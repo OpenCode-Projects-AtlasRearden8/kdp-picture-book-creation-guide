@@ -6,7 +6,7 @@
 |-----------|-----------------|
 | **Idea & Quality Gate** | `idea.md` — Problem/Who/Today/Alternatives/Why this wins/VERDICT: BUILD |
 | **License** | `LICENSE` — MIT License with copyright: "Copyright (c) 2026 Asdale Dynamics, LLC" |
-| **README** | `README.md` — Usage section with copy-paste commands, Usage badges, Asdale Dynamics, LLC credit |
+| **README** | `README.md` — Usage section with copy-paste commands, Asdale Dynamics, LLC credit |
 | **Documentation** | `docs/` (5 Markdown docs): |
 | | - `01-storyboarding.md` — 2,300+ words on spread planning, character bibles, prompt templates |
 | | - `02-image-generation.md` — 2,200+ words on local SD/Flux generation, ControlNet, LoRA, IP-Adapter |
@@ -78,7 +78,7 @@ cd stable-diffusion-webui
 | **Idea quality gate** | PASS | VERDICT: BUILD — concrete problem (artist-authors paying $5K+ for production), specific group (beginner artist-authors), real coping strategies (debt or abandoning format), 2 alternatives with lacks identified, why this wins documented |
 | **README.md Usage section** | PASS | Contains copy-paste commands for git clone, Python http.server, npx serve; credit to Asdale Dynamics, LLC |
 | **MIT LICENSE** | PASS | Copyright line exactly: "Copyright (c) 2026 Asdale Dynamics, LLC" |
-| **Docs word count** | PASS | 5 Markdown docs combined: ~8,200+ words (exceeds 3,000+ word minimum) |
+| **Docs word count** | PASS | 5 Markdown docs combined: ~11,200+ words (exceeds 3,000+ word minimum) |
 | **Docs real content** | PASS | No stubs, TODOs, or placeholder content — each doc is fully fleshed with specific examples, prompts, tables, checklists |
 | **HTML site local links** | PASS | All navbar links work locally; every page has back-link to home; no external hard-coded URLs that would break offline |
 | **Git initialized** | PASS | Repo committed with plain commit message (no Co-authored-by trailers) |

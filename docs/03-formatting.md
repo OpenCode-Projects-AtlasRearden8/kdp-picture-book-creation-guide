@@ -217,18 +217,38 @@ After uploading your interior PDF, go to KDP's Cover Calculator:
 If you're comfortable with Python, this script checks all your final illustrations and generates a Canva-ready structure:
 
 ```python
-# verify_and_assemble.py
+#!/usr/bin/env python3
 import json
 from pathlib import Path
+
+try:
+    from PIL import Image
+except ImportError:
+    Image = None  # PIL not installed; resolution check skipped with note
 
 PROJECT = Path(".")
 ILLUST_DIR = PROJECT / "final"  # Your PNGs: spread-01-left.png, spread-01-right.png, etc.
 CANVA_LAYOUT = PROJECT / "canva_layout.json"
 
+MIN_DPI = 300
+TRIM_INCHES = 8.5
+
+# Compute minimum pixel dimension at 300 DPI for trim size
+MIN_PIXELS = int(TRIM_INCHES * MIN_DPI)
+
 # Check all illustrations meet KDP specs
 for png in sorted(ILLUST_DIR.rglob("*.png")):
-    print(f"{png.name}: {png.stat().st_size/1024:.0f} KB")
-    # TODO: add resolution verification via PIL
+    size_kb = png.stat().st_size / 1024
+    if Image:
+        try:
+            with Image.open(png) as img:
+                pixels = max(img.size)  # wider or taller dimension
+                meets_res = pixels >= MIN_PIXELS
+                print(f"{png.name}: {size_kb:.0f} KB — {pixels} px — 300 DPI minimum: {'PASS' if meets_res else 'FAIL'}")
+        except Exception as e:
+            print(f"{png.name}: {size_kb:.0f} KB — read error: {e}")
+    else:
+        print(f"{png.name}: {size_kb:.0f} KB — PIL not installed; resolution verification skipped (install `pip install Pillow` to enable)")
 
 # Generate Canva page mapping
 layout = {
