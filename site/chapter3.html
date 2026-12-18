@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 3 — KDP Formatting Specs for Picture Books</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #1a1a1a; max-width: 800px; margin: 2rem auto; padding: 1rem; background: #ffffff; }
+  .back-link { display: inline-block; margin-bottom: 1.5rem; }
+  h1 { margin: 0 0 1rem 0; font-size: 1.5rem; color: #2c3e50; border-bottom: 1px solid #e5e7eb; padding-bottom: 0.5rem; }
+  h2 { font-size: 1.25rem; color: #2c3e50; margin-top: 1.5rem; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+  th, td { padding: 0.5rem; border: 1px solid #e2e8f0; text-align: left; }
+  pre { background: #f8fafc; border: 1px solid #e2e8f0; padding: 1rem; border-radius: 0.375rem; overflow-x: auto; }
+  code { background: #f1f5f9; padding: 0.125rem 0.375rem; border-radius: 0.25px; font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, monospace; font-size: 0.9rem; color: #6b7280; }
+</style>
+</head>
+<body>
+
+<div class="back-link"><a href="index.html">&larr; Back to Guide Home</a></div>
+
+<h1>Chapter 3 — KDP Formatting Specs for Picture Books</h1>
+
+<p>You have your storyboards planned and your illustrations generated. Now you need to turn these into a print-ready PDF that Amazon KDP will accept without rejection. This chapter covers the exact specifications KDP requires, the tools you can use, and the exact steps to get your book from folder to upload.</p>
+
+<h2>KDP's Non-Negotiable Requirements</h2>
+
+<table>
+  <thead><tr><th>Requirement</th><th>Value / Specification</th></tr></thead>
+  <tbody>
+    <tr><td>Trim Size</td><td>8.5" x 8.5" (square) recommended for beginners</td></tr>
+    <tr><td>Bleed</td><td>0.125" (1/8 inch) on all sides, outside only</td></tr>
+    <tr><td>Margin/Gutter</td><td>Minimum 0.25" inside, 0.5" recommended for center spread</td></tr>
+    <tr><td>Page Count</td><td>Minimum 24 pages, must be multiple of 4</td></tr>
+    <tr><td>Color Profile</td><td>sRGB only</td></tr>
+    <tr><td>Resolution</td><td>300 DPI minimum for color interior</td></tr>
+    <tr><td>File Format</td><td>PDF (PDF 1.7 or earlier)</td></tr>
+    <tr><td>Cover File</td><td>Separate PDF, front + spine + back</td></tr>
+    <tr><td>Fonts</td><td>Embedded or subsetted</td></tr>
+  </tbody>
+</table>
+
+<h2>Tools for Creating the Interior PDF</h2>
+
+<ol>
+  <li><strong>Canva (Free, Easiest)</strong> — Browser-based, visual drag-and-drop, auto-align, no LaTeX learning curve</li>
+  <li><strong>Affinity Publisher 2 ($70 one-time)</strong> — Native 300 DPI, ICC color management, precise margin guides</li>
+  <li><strong>LaTeX / Templates (Free, Power User)</strong> — Absolute precision, version-controlled, steep learning curve</li>
+</ol>
+
+<p><strong>For this guide: Canva is the recommended starting point.</strong></p>
+
+<h2>Step-by-Step: Building the Interior in Canva</h2>
+
+<h3>Step 1: Create the Canva Design</h3>
+<ol>
+  <li>Go to canva.com → "Create a design" → "Custom size"</li>
+  <li>Width: 8.625 inches, Height: 8.625 inches (trim + bleed)</li>
+  <li>Click "Create new design"</li>
+  <li>Canva auto-adds 0.125" bleed on all sides</li>
+</ol>
+
+<h3>Step 2: Set Up Page Masters</h3>
+<ol>
+  <li>Duplicate pages until you have 32 (or your page count)</li>
+  <li>Mark left/right for each spread pair</li>
+  <li>Add gutter guides: 0.25" from center on each page</li>
+</ol>
+
+<h3>Step 3: Place Your Illustrations</h3>
+<p>Two workflows:</p>
+<ul>
+  <li><strong>Workflow A:</strong> Full spread → split in Canva</li>
+  <li><strong>Workflow B (Recommended):</strong> Generate left and right separately → place individually</li>
+</ul>
+
+<p><strong>Gutter rule:</strong> Keep all important elements ≥ 0.5" from center (150 px at 300 DPI for 8.5" square).</p>
+
+<h3>Step 4: Add Your Text</h3>
+<ul>
+  <li>Font: Playfair Display (serif) or Montserrat (sans)</li>
+  <li>Size: 24–36 pt minimum</li>
+  <li>Position: Upper 60% of each spread</li>
+  <li>Line spacing: 1.2–1.5</li>
+</ul>
+
+<h3>Step 5: Export as Print PDF</h3>
+<ol>
+  <li>Share → Download → PDF Print</li>
+  <li>Check: "Crop marks and bleed marks"</li>
+  <li>Verify: crop marks show 8.5" x 8.5" inner rectangle, bleed extends 0.125"</li>
+</ol>
+
+<h2>Step-by-Step: Building the Cover in Canva</h2>
+
+<h3>Cover Dimensions Formula (Paperback)</h3>
+
+<table>
+  <thead><tr><th>Component</th><th>Formula</th><th>Example (32 pages)</th></tr></thead>
+  <tbody>
+    <tr><td>Front cover width</td><td>Trim width + 0.5" spine wrap</td><td>8.5" + 0.5" = 9.0"</td></tr>
+    <tr><td>Spine width</td><td>Page count × spine thickness per page</td><td>≈ 0.125"</td></tr>
+    <tr><td>Back cover width</td><td>Trim width + 0.5" spine wrap</td><td>9.0"</td></tr>
+    <tr><td>Total cover width</td><td>Front + spine + back</td><td>18.125"</td></tr>
+    <tr><td>Cover height</td><td>Trim height + 0.5" bleed</td><td>9.0"</td></tr>
+  </tbody>
+</table>
+
+<p>For 32 pages on standard cream paper: <strong>Total cover size: 18.125" × 9.0"</strong></p>
+
+<h3>Step 1: Create Cover Design</h3>
+<ol>
+  <li>Custom size: 18.125" width × 9.0" height</li>
+  <li>Divide: Front (9.0") | Spine (0.125") | Back (9.0")</li>
+  <li>Upload front illustration, title, author name</li>
+</ol>
+
+<h3>Step 2: Export Cover PDF</h3>
+<ol>
+  <li>Share → Download → PDF Print</li>
+  <li>Check: "Crop marks and bleed marks"</li>
+  <li>Verify with KDP's Cover Calculator after uploading interior</li>
+</ol>
+
+<h2>Common Formatting Mistakes</h2>
+
+<table>
+  <thead><tr><th>Mistake</th><th>Symptom</th><th>Fix</th></tr></thead>
+  <tbody>
+    <tr><td>Bleed not included</td><td>White borders after printing</td><td>Re-export with bleed marks checked</td></tr>
+    <tr><td>Text in gutter</td><td>Text disappears in binding</td><td>Move text ≥ 0.25" from center</td></tr>
+    <tr><td>Color profile wrong</td><td>Colors look dull/muted</td><td>Convert all files to sRGB before importing</td></tr>
+    <tr><td>Page count not multiple of 4</td><td>Upload error</td><td>Add/remove blank page</td></tr>
+    <tr><td>Spine text too narrow</td><td>Title cuts off</td><td>Use KDP Cover Calculator</td></tr>
+  </tbody>
+</table>
+
+<p><strong>Read the full chapter:</strong> <a href="../docs/03-formatting.md">docs/03-formatting.md</a></p>
+
+<footer style="margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #e5e7eb; color: #6b7280; font-size: 0.9rem;">
+  <p>Part of the KDP Picture Book Creation Guide by Asdale Dynamics, LLC.</p>
+</footer>
+
+</body>
+</html>
